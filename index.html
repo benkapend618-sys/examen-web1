@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clinique Prestige - Soins d'excellence</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    
+    <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+    <!-- ============================================
+    HEADER
+    ============================================ -->
+    <header class="navbar">
+        <div class="container">
+            <a href="#" class="logo" data-page="accueil">
+                <i class="fas fa-heartbeat"></i> Clinique Prestige
+            </a>
+
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#accueil" data-page="accueil">Accueil</a></li>
+                <li><a href="#specialites" data-page="specialites">Spécialités</a></li>
+                <li><a href="#medecins" data-page="medecins">Médecins</a></li>
+                <li><a href="#avis" data-page="avis">Avis</a></li>
+                <li><a href="#rdv" data-page="rdv" class="btn btn-secondary">Prendre RDV</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- ============================================
+    PAGES
+    ============================================ -->
+    <main>
+
+        <!-- PAGE ACCUEIL -->
+        <div class="page active" id="page-accueil">
+            <section class="hero">
+                <div class="hero-slider" id="heroSlider">
+                    <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1586773860418-d37222d8fce3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');"></div>
+                    <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');"></div>
+                    <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');"></div>
+                    <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');"></div>
+                    <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');"></div>
+                </div>
+                <div class="hero-overlay"></div>
+                <div class="slider-dots" id="sliderDots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                    <span class="dot" data-index="3"></span>
+                    <span class="dot" data-index="4"></span>
+                </div>
+
+                <div class="container">
+                    <div class="hero-content">
+                        <div class="hero-badge">
+                            <i class="fas fa-clock"></i> Urgence 24/7
+                        </div>
+                        <h1>Des soins d'excellence, <span>une humanité</span> d'abord</h1>
+                        <p>
+                            La Clinique Prestige réunit des spécialistes de renom dans un cadre
+                            moderne et chaleureux. Votre santé, notre priorité.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#rdv" class="btn btn-tertiary" data-page="rdv">
+                                <i class="fas fa-calendar-check"></i> Prendre RDV
+                            </a>
+                            <a href="#medecins" class="btn btn-outline" data-page="medecins">
+                                <i class="fas fa-user-md"></i> Nos médecins
+                            </a>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="stat">
+                                <div class="number">15+</div>
+                                <div class="label">Médecins spécialistes</div>
+                            </div>
+                            <div class="stat">
+                                <div class="number">10K+</div>
+                                <div class="label">Patients accompagnés</div>
+                            </div>
+                            <div class="stat">
+                                <div class="number">98%</div>
+                                <div class="label">Taux de satisfaction</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- PAGE SPÉCIALITÉS -->
+        <div class="page" id="page-specialites">
+            <section class="section">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Nos spécialités</h2>
+                        <p>Des soins de pointe dans tous les domaines de la médecine</p>
+                    </div>
+                    <div class="specialties-grid">
+                        <div class="specialty-card">
+                            <div class="icon"><i class="fas fa-heart"></i></div>
+                            <h3>Cardiologie</h3>
+                            <p>Prise en charge complète des pathologies cardiaques avec un plateau technique dernier cri.</p>
+                            <span class="badge-new">Nouveau</span>
+                        </div>
+                        <div class="specialty-card">
+                            <div class="icon"><i class="fas fa-brain"></i></div>
+                            <h3>Neurologie</h3>
+                            <p>Diagnostic et traitement des troubles neurologiques par une équipe multidisciplinaire.</p>
+                        </div>
+                        <div class="specialty-card">
+                            <div class="icon"><i class="fas fa-bone"></i></div>
+                            <h3>Orthopédie</h3>
+                            <p>Chirurgie et rééducation pour pathologies osseuses, articulaires et sportives.</p>
+                        </div>
+                        <div class="specialty-card">
+                            <div class="icon"><i class="fas fa-child"></i></div>
+                            <h3>Pédiatrie</h3>
+                            <p>Suivi médical des nourrissons, enfants et adolescents dans un environnement adapté.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- PAGE MÉDECINS AVEC PHOTOS -->
+        <div class="page" id="page-medecins">
+            <section class="section section-doctors">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Nos médecins</h2>
+                        <p>Des experts à votre écoute</p>
+                    </div>
+                    <div class="doctors-grid">
+
+                        <!-- Dr. Aboubacar Koné (Côte d'Ivoire) -->
+                        <div class="doctor-card">
+                            <img class="photo" src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Dr. Aboubacar Koné" loading="lazy" />
+                            <div class="flag">🇨🇮</div>
+                            <h3>Dr. Aboubacar Koné</h3>
+                            <p class="specialty">Cardiologue</p>
+                            <p class="origin">Abidjan, Côte d'Ivoire</p>
+                            <div class="status available">
+                                <span class="dot available"></span> Disponible
+                            </div>
+                            <a href="#rdv" class="btn btn-secondary" data-page="rdv">Prendre RDV</a>
+                        </div>
+
+                        <!-- Dr. Aminata Diop (Sénégal) -->
+                        <div class="doctor-card">
+                            <img class="photo" src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Dr. Aminata Diop" loading="lazy" />
+                            <div class="flag">🇸🇳</div>
+                            <h3>Dr. Aminata Diop</h3>
+                            <p class="specialty">Neurologue</p>
+                            <p class="origin">Dakar, Sénégal</p>
+                            <div class="status available">
+                                <span class="dot available"></span> Disponible
+                            </div>
+                            <a href="#rdv" class="btn btn-secondary" data-page="rdv">Prendre RDV</a>
+                        </div>
+
+                        <!-- Dr. Chantal Ngo Mbog (Cameroun) -->
+                        <div class="doctor-card">
+                            <img class="photo" src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Dr. Chantal Ngo Mbog" loading="lazy" />
+                            <div class="flag">🇨🇲</div>
+                            <h3>Dr. Chantal Ngo Mbog</h3>
+                            <p class="specialty">Pédiatre</p>
+                            <p class="origin">Yaoundé, Cameroun</p>
+                            <div class="status available">
+                                <span class="dot available"></span> Disponible
+                            </div>
+                            <a href="#rdv" class="btn btn-secondary" data-page="rdv">Prendre RDV</a>
+                        </div>
+
+                        <!-- Dr. Mamadou Diallo (Mali) -->
+                        <div class="doctor-card">
+                            <img class="photo" src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Dr. Mamadou Diallo" loading="lazy" />
+                            <div class="flag">🇲🇱</div>
+                            <h3>Dr. Mamadou Diallo</h3>
+                            <p class="specialty">Orthopédiste</p>
+                            <p class="origin">Bamako, Mali</p>
+                            <div class="status available">
+                                <span class="dot available"></span> Disponible
+                            </div>
+                            <a href="#rdv" class="btn btn-secondary" data-page="rdv">Prendre RDV</a>
+                        </div>
+
+                        <!-- Dr. Fatou Camara (Guinée) -->
+                        <div class="doctor-card">
+                            <img class="photo" src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Dr. Fatou Camara" loading="lazy" />
+                            <div class="flag">🇬🇳</div>
+                            <h3>Dr. Fatou Camara</h3>
+                            <p class="specialty">Gynécologue</p>
+                            <p class="origin">Conakry, Guinée</p>
+                            <div class="status unavailable">
+                                <span class="dot unavailable"></span> Indisponible
+                            </div>
+                            <a href="#rdv" class="btn btn-secondary" style="opacity:0.5; cursor:not-allowed;" data-page="rdv">Indisponible</a>
+                        </div>
+
+                        <!-- Dr. Jean-Paul Kabila (RDC) -->
+                        <div class="doctor-card">
+                            <img class="photo" src="https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Dr. Jean-Paul Kabila" loading="lazy" />
+                            <div class="flag">🇨🇩</div>
+                            <h3>Dr. Jean-Paul Kabila</h3>
+                            <p class="specialty">Chirurgien général</p>
+                            <p class="origin">Kinshasa, RDC</p>
+                            <div class="status available">
+                                <span class="dot available"></span> Disponible
+                            </div>
+                            <a href="#rdv" class="btn btn-secondary" data-page="rdv">Prendre RDV</a>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- PAGE AVIS -->
+        <div class="page" id="page-avis">
+            <section class="section section-testimonials">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Ce que disent nos patients</h2>
+                        <p>Des retours authentiques sur leur expérience à la clinique</p>
+                    </div>
+                    <div class="testimonials-grid">
+                        <div class="testimonial-card">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <blockquote>"Une équipe exceptionnelle, un suivi personnalisé et des installations modernes. Je recommande vivement."</blockquote>
+                            <div class="patient">
+                                <div>
+                                    <div class="name">Marie Dubois</div>
+                                    <div class="role">Patiente en cardiologie</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <blockquote>"Le Dr. Diop m'a pris en charge rapidement. Un professionnalisme et une humanité rares."</blockquote>
+                            <div class="patient">
+                                <div>
+                                    <div class="name">Philippe Moreau</div>
+                                    <div class="role">Patient en neurologie</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <blockquote>"Un accueil chaleureux, des délais respectés et des médecins à l'écoute. La clinique de référence."</blockquote>
+                            <div class="patient">
+                                <div>
+                                    <div class="name">Émilie Rousseau</div>
+                                    <div class="role">Patiente en pédiatrie</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- PAGE RDV -->
+        <div class="page" id="page-rdv">
+            <section class="section section-appointment">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Prendre rendez-vous</h2>
+                        <p>Remplissez le formulaire et nous vous recontacterons sous 24h</p>
+                    </div>
+                    <div class="appointment-wrapper">
+                        <div class="appointment-info">
+                            <h3>Pourquoi choisir la Clinique Prestige ?</h3>
+                            <p>Nous mettons un point d'honneur à offrir un parcours de soin fluide, personnalisé et bienveillant.</p>
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> Équipe médicale pluridisciplinaire</li>
+                                <li><i class="fas fa-check-circle"></i> Équipement de dernière génération</li>
+                                <li><i class="fas fa-check-circle"></i> Délais d'attente réduits</li>
+                                <li><i class="fas fa-check-circle"></i> Suivi post-consultation personnalisé</li>
+                            </ul>
+                        </div>
+                        <form class="appointment-form" id="rdvForm">
+                            <div class="form-group">
+                                <label for="name">Nom complet</label>
+                                <input type="text" id="name" placeholder="ex: Jean Dupont" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" placeholder="ex: jean.dupont@email.com" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Téléphone</label>
+                                <input type="tel" id="phone" placeholder="ex: 06 12 34 56 78" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="specialty">Spécialité souhaitée</label>
+                                <select id="specialty">
+                                    <option value="">Choisissez une spécialité</option>
+                                    <option value="cardiologie">Cardiologie</option>
+                                    <option value="neurologie">Neurologie</option>
+                                    <option value="orthopedie">Orthopédie</option>
+                                    <option value="pediatrie">Pédiatrie</option>
+                                    <option value="gynecologie">Gynécologie</option>
+                                    <option value="chirurgie">Chirurgie générale</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message (optionnel)</label>
+                                <textarea id="message" placeholder="Décrivez brièvement votre besoin..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i> Envoyer ma demande
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <!-- ============================================
+    FOOTER
+    ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo"><i class="fas fa-heartbeat"></i> Clinique Prestige</div>
+                    <p>Des soins d'excellence dans un cadre humain et moderne. La santé au cœur de nos priorités.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Liens rapides</h4>
+                    <ul>
+                        <li><a href="#accueil" data-page="accueil">Accueil</a></li>
+                        <li><a href="#specialites" data-page="specialites">Spécialités</a></li>
+                        <li><a href="#medecins" data-page="medecins">Médecins</a></li>
+                        <li><a href="#rdv" data-page="rdv">Prendre RDV</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Consultations</a></li>
+                        <li><a href="#">Urgences</a></li>
+                        <li><a href="#">Téléconsultation</a></li>
+                        <li><a href="#">Bilans de santé</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+243991851513"><i class="fas fa-phone"></i> +243991 851 513</a></li>
+                        <li><a href="mailto:contact@clinique-prestige.fr"><i class="fas fa-envelope"></i> contact@clinique-prestige.fr</a></li>
+                        <li><i class="fas fa-map-marker-alt"></i> Quartier Mbank, Libreville</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Clinique Prestige. Toujours là pour vous rendre service.</span>
+                <span>Mentions légales · Politique de confidentialité · BCDC</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/scripts.js" defer></script>
+
+</body>
+</html>
